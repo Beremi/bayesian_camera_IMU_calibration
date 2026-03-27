@@ -1,0 +1,59 @@
+{
+    "schemaVersion": 2,
+    "sessionId": "session_20260327T155116_284Z_d0e7ae1a",
+    "sessionLabel": "test",
+    "status": "COMPLETED",
+    "startedAtUtc": "2026-03-27T15:51:16.284194Z",
+    "completedAtUtc": "2026-03-27T15:51:24.540937Z",
+    "monotonicSessionStartElapsedRealtimeNanos": 1143106984134125,
+    "sensorRegistrationElapsedRealtimeNanos": 1143107267853648,
+    "videoStartElapsedRealtimeNanos": 1143107328485606,
+    "stopRequestedElapsedRealtimeNanos": 1143115007644098,
+    "imuStopElapsedRealtimeNanos": 1143115007646702,
+    "videoFinalizeElapsedRealtimeNanos": 1143115236983617,
+    "failureMessage": null,
+    "camera": {
+        "resolutionPreset": "FHD",
+        "targetFramesPerSecond": 30,
+        "audioEnabled": false,
+        "timestampSource": "REALTIME"
+    },
+    "sensors": {
+        "accelerometerEnabled": true,
+        "gyroscopeEnabled": true,
+        "samplingPreset": "GAME",
+        "expectedRateHz": 50
+    },
+    "device": {
+        "manufacturer": "Google",
+        "brand": "google",
+        "model": "Pixel 9a",
+        "device": "tegu",
+        "product": "tegu",
+        "apiLevel": 36,
+        "androidRelease": "16",
+        "appVersionName": "0.1.0",
+        "appVersionCode": 1
+    },
+    "files": {
+        "videoFileName": "video.mp4",
+        "imuFileName": "imu.csv",
+        "framesFileName": "frames.csv",
+        "manifestFileName": "session.json",
+        "videoBytes": 11491472,
+        "imuBytes": 61501,
+        "framesBytes": 10147,
+        "manifestBytes": 0
+    },
+    "sampleCounts": {
+        "accelerometer": 450,
+        "gyroscope": 451
+    },
+    "frameCount": 237,
+    "captureRootDescription": "content://com.android.externalstorage.documents/tree/primary%3ADownload%2FOutcamera/document/primary%3ADownload%2FOutcamera",
+    "notes": [
+        "Best-effort synchronization using monotonic timestamps from SystemClock.elapsedRealtimeNanos and SensorEvent.timestamp.",
+        "This prototype records raw accelerometer and gyroscope samples without filtering or fusion.",
+        "Operator label: test"
+    ]
+}
