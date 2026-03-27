@@ -1,28 +1,112 @@
 {
-    "schemaVersion": 2,
-    "sessionId": "session_20260327T155116_284Z_d0e7ae1a",
-    "sessionLabel": "test",
+    "schemaVersion": 3,
+    "sessionId": "session_20260327T185249_129Z_eb5d9935",
+    "sessionLabel": "test2",
     "status": "COMPLETED",
-    "startedAtUtc": "2026-03-27T15:51:16.284194Z",
-    "completedAtUtc": "2026-03-27T15:51:24.540937Z",
-    "monotonicSessionStartElapsedRealtimeNanos": 1143106984134125,
-    "sensorRegistrationElapsedRealtimeNanos": 1143107267853648,
-    "videoStartElapsedRealtimeNanos": 1143107328485606,
-    "stopRequestedElapsedRealtimeNanos": 1143115007644098,
-    "imuStopElapsedRealtimeNanos": 1143115007646702,
-    "videoFinalizeElapsedRealtimeNanos": 1143115236983617,
+    "startedAtUtc": "2026-03-27T18:52:49.129319Z",
+    "completedAtUtc": "2026-03-27T18:52:57.899243Z",
+    "monotonicSessionStartElapsedRealtimeNanos": 1153999829217253,
+    "sensorRegistrationElapsedRealtimeNanos": 1154000361269336,
+    "videoStartElapsedRealtimeNanos": 1154000441003874,
+    "stopRequestedElapsedRealtimeNanos": 1154008348585136,
+    "imuStopElapsedRealtimeNanos": 1154008348592216,
+    "videoFinalizeElapsedRealtimeNanos": 1154008549066297,
     "failureMessage": null,
     "camera": {
         "resolutionPreset": "FHD",
         "targetFramesPerSecond": 30,
         "audioEnabled": false,
-        "timestampSource": "REALTIME"
+        "timestampSource": "REALTIME",
+        "controlRequest": {
+            "scientificCaptureMode": true,
+            "targetFpsRange": "30-30",
+            "videoStabilizationModeRequested": "OFF",
+            "opticalStabilizationModeRequested": "OFF",
+            "autoFocusModeRequested": "OFF",
+            "focusDistanceDioptersRequested": 0.2650956
+        },
+        "staticMetadata": {
+            "logicalCameraId": "0",
+            "availablePhysicalCameraIds": [],
+            "sensorOrientationDegrees": 90,
+            "activeArrayBounds": {
+                "left": 0,
+                "top": 0,
+                "right": 4000,
+                "bottom": 3000
+            },
+            "focalLengthsMillimeters": [
+                4.53
+            ],
+            "hyperfocalDistanceDiopters": 0.2650956,
+            "minimumFocusDistanceDiopters": 20.0,
+            "lensIntrinsicCalibration": [
+                2694.107,
+                2694.107,
+                2000.6089,
+                1507.567,
+                0.0
+            ],
+            "lensDistortion": [
+                0.15084998,
+                -0.44805366,
+                0.38709834,
+                0.0,
+                0.0
+            ],
+            "availableVideoStabilizationModes": [
+                "OFF",
+                "ON",
+                "PREVIEW_STABILIZATION"
+            ],
+            "availableOpticalStabilizationModes": [
+                "OFF",
+                "ON"
+            ]
+        }
     },
     "sensors": {
         "accelerometerEnabled": true,
         "gyroscopeEnabled": true,
         "samplingPreset": "GAME",
-        "expectedRateHz": 50
+        "expectedRateHz": 50,
+        "preferUncalibratedSensors": true,
+        "sensorMetadata": [
+            {
+                "logicalSensorName": "accelerometer",
+                "recordedSensorType": "accelerometer_uncalibrated",
+                "stringType": "android.sensor.accelerometer_uncalibrated",
+                "name": "LSM6DSV Accelerometer-Uncalibrated",
+                "vendor": "STMicro",
+                "version": 1,
+                "maximumRange": 156.9064,
+                "resolution": 0.0047856453,
+                "powerMilliAmps": 0.001,
+                "minDelayMicroseconds": 5000,
+                "fifoReservedEventCount": 3000,
+                "fifoMaxEventCount": 3000,
+                "reportingMode": 0,
+                "wakeUpSensor": false,
+                "hasBiasColumns": true
+            },
+            {
+                "logicalSensorName": "gyroscope",
+                "recordedSensorType": "gyroscope_uncalibrated",
+                "stringType": "android.sensor.gyroscope_uncalibrated",
+                "name": "LSM6DSV Gyroscope-Uncalibrated",
+                "vendor": "STMicro",
+                "version": 1,
+                "maximumRange": 34.906063,
+                "resolution": 0.0012217305,
+                "powerMilliAmps": 0.001,
+                "minDelayMicroseconds": 5000,
+                "fifoReservedEventCount": 3000,
+                "fifoMaxEventCount": 3000,
+                "reportingMode": 0,
+                "wakeUpSensor": false,
+                "hasBiasColumns": true
+            }
+        ]
     },
     "device": {
         "manufacturer": "Google",
@@ -39,21 +123,54 @@
         "videoFileName": "video.mp4",
         "imuFileName": "imu.csv",
         "framesFileName": "frames.csv",
+        "cameraResultsFileName": "camera_results.csv",
         "manifestFileName": "session.json",
-        "videoBytes": 11491472,
-        "imuBytes": 61501,
-        "framesBytes": 10147,
-        "manifestBytes": 0
+        "videoBytes": 11732063,
+        "imuBytes": 111161,
+        "framesBytes": 10456,
+        "cameraResultsBytes": 36248,
+        "manifestBytes": 6352
     },
     "sampleCounts": {
-        "accelerometer": 450,
-        "gyroscope": 451
+        "accelerometer": 465,
+        "gyroscope": 465
     },
-    "frameCount": 237,
+    "frameCount": 244,
+    "cameraResultCount": 246,
     "captureRootDescription": "content://com.android.externalstorage.documents/tree/primary%3ADownload%2FOutcamera/document/primary%3ADownload%2FOutcamera",
+    "quality": {
+        "frameTimestampsLogged": true,
+        "cameraResultsLogged": true,
+        "frameCount": 244,
+        "cameraResultCount": 246,
+        "matchedFrameResultCount": 243,
+        "unmatchedFrameCount": 1,
+        "unmatchedCameraResultCount": 3,
+        "timestampSourceRealtime": true,
+        "videoStabilizationOffObserved": true,
+        "opticalStabilizationOffObserved": true,
+        "focusDistanceStable": true,
+        "focusDistanceMinDiopters": 0.2651071,
+        "focusDistanceMaxDiopters": 0.2651071,
+        "afLockedObserved": true,
+        "aeConvergedObserved": true,
+        "awbConvergedObserved": true,
+        "observedImuRatesHz": {
+            "accelerometer": 58.236010232383784,
+            "gyroscope": 58.235830077687176
+        },
+        "imuTimestampsMonotonic": {
+            "accelerometer": true,
+            "gyroscope": true
+        },
+        "issues": [
+            "Not every analysis frame had a matching camera capture result."
+        ]
+    },
     "notes": [
-        "Best-effort synchronization using monotonic timestamps from SystemClock.elapsedRealtimeNanos and SensorEvent.timestamp.",
-        "This prototype records raw accelerometer and gyroscope samples without filtering or fusion.",
-        "Operator label: test"
+        "Best-effort synchronization uses SystemClock.elapsedRealtimeNanos, SensorEvent.timestamp, frames.csv, and camera_results.csv.",
+        "The app prefers uncalibrated accelerometer and gyroscope sensors when the device exposes them.",
+        "Scientific camera mode requests stabilization off and logs per-frame Camera2 capture metadata for downstream quality checks.",
+        "Operator label: test2"
     ]
 }
